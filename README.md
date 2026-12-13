@@ -2,7 +2,7 @@
 
 Software engineer, team lead, Laravel & Vue.js practitioner, and **the human in the loop**.
 
-I lead a team building production Vue 3 + TypeScript platforms in Bucharest, and I write about using AI in real engineering work without giving up architecture, security or quality.
+I lead a team in Bucharest that builds production Vue 3 + TypeScript apps, and I write about how I use AI in my day-to-day engineering work without handing it the decisions on architecture, security or quality.
 
 **My rule for working with AI:** the AI executes, I understand, I decide, I ship.
 
@@ -18,6 +18,10 @@ I lead a team building production Vue 3 + TypeScript platforms in Bucharest, and
 
 #### Latest writing
 
+- [My first production deploy with Ploi: a Laravel app on DigitalOcean](https://ghitu.com/blog/first-deploy-with-ploi/)
+- [I'm a developer, and I've stopped steering my kids toward programming](https://ghitu.com/blog/preparing-my-kids-for-ai/)
+- [A day at the office: leading a Vue team with AI in the loop](https://ghitu.com/blog/a-day-at-the-office/)
+- [One Vue app, built by AI three times: no skill, vuejs-ai/skills, and vue-enterprise](https://ghitu.com/blog/same-vue-app-three-times/)
 - [AI executes, you decide: engineering notes from I LOVE Tech 2026](https://ghitu.com/blog/ai-executes-you-decide/)
 
 More at **[ghitu.com/blog](https://ghitu.com/blog/)** (English) · [în română](https://ghitu.com/ro/blog/)
