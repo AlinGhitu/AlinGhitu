@@ -18,6 +18,7 @@ I lead a team in Bucharest that builds production Vue 3 + TypeScript apps, and I
 
 #### Latest writing
 
+- [Vue, Laravel and AI in December 2026: what I'd update and what can wait](https://ghitu.com/blog/vue-laravel-ai-december-2026/)
 - [My first production deploy with Ploi: a Laravel app on DigitalOcean](https://ghitu.com/blog/first-deploy-with-ploi/)
 - [I'm a developer, and I've stopped steering my kids toward programming](https://ghitu.com/blog/preparing-my-kids-for-ai/)
 - [A day at the office: leading a Vue team with AI in the loop](https://ghitu.com/blog/a-day-at-the-office/)
